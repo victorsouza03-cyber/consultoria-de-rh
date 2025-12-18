@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <link rel="icon" href="./logo.jpeg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Bruna Ferreira Consultoria - Consultoria em RH</title>
+
+  <meta name="description" content="Estruture o RH da sua empresa com processos claros, contratações assertivas e equipes mais produtivas. Converse com uma consultora especialista.">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hero-title { animation: fadeUp .8s ease forwards; }
+    .hero-subtitle { animation: fadeUp .8s ease forwards; animation-delay: .25s; opacity: 0; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(34,197,94,.45); }
+      70% { box-shadow: 0 0 0 14px rgba(34,197,94,0); }
+      100% { box-shadow: 0 0 0 0 rgba(34,197,94,0); }
+    }
+
+    @media (max-width: 768px) {
+      .parallax { background-attachment: scroll; }
+    }
+  </style>
+</head>
+
+<body class="bg-[#f7f3ef] text-gray-800">
+
+  <!-- HERO -->
+  <section class="relative max-w-6xl mx-auto px-4 py-32 text-center reveal mt-6
+                  bg-[url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1600&auto=format&fit=crop')]
+                  bg-cover bg-center parallax rounded-3xl overflow-hidden shadow-lg">
+
+    <div class="absolute inset-0 bg-white/85"></div>
+
+    <div class="absolute top-6 left-6 md:top-8 md:left-10 z-30 flex items-center">
+      <img src="./logo.jpeg" alt="Logo Bruna Ferreira Consultoria" class="w-10 h-10 md:w-12 md:h-12 rounded-full object-cover shadow-sm border border-stone-200">
+      <div class="ml-3 text-left">
+        <span class="block font-bold text-gray-900 text-xs md:text-sm">
+          Bruna Ferreira
+        </span>
+        <span class="block text-[10px] md:text-xs text-gray-700 font-bold uppercase tracking-tight">
+          Consultoria
+        </span>
+      </div>
+    </div>
+
+    <div class="relative z-10">
+      <h1 class="hero-title text-3xl md:text-5xl font-bold mb-5 text-gray-900">
+        Estruture o RH da sua empresa<br class="hidden md:block">
+        e contrate com mais segurança
+      </h1>
+
+      <p class="hero-subtitle text-base md:text-lg text-gray-600 max-w-3xl mx-auto mb-8">
+        Reduza erros de contratação, organize processos e desenvolva equipes
+        com apoio de uma consultora especialista em Gestão de Pessoas.
+      </p>
+    </div>
+  </section>
+
+  <!-- DESAFIOS -->
+  <section class="py-24 reveal bg-stone-50/30">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">
+        Sua empresa enfrenta algum desses desafios?
+      </h2>
+      <div class="w-20 h-1 bg-stone-400 mx-auto rounded-full mb-16"></div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-left">
+        <!-- Cards -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-100 hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="w-12 h-12 bg-red-50 text-red-500 rounded-lg flex items-center justify-center text-2xl mb-4">📉</div>
+          <h3 class="font-bold mb-2">Alta rotatividade</h3>
+          <p class="text-gray-600 text-sm">Perda constante de talentos e custos elevados com novas contratações.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-100 hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="w-12 h-12 bg-red-50 text-red-500 rounded-lg flex items-center justify-center text-2xl mb-4">⚙️</div>
+          <h3 class="font-bold mb-2">Falta de processos</h3>
+          <p class="text-gray-600 text-sm">RH desorganizado, gerando insegurança e falhas na gestão.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-100 hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="w-12 h-12 bg-red-50 text-red-500 rounded-lg flex items-center justify-center text-2xl mb-4">🤯</div>
+          <h3 class="font-bold mb-2">Líderes sobrecarregados</h3>
+          <p class="text-gray-600 text-sm">Gestores focados no operacional por falta de estrutura.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-100 hover:shadow-xl hover:-translate-y-1 transition">
+          <div class="w-12 h-12 bg-red-50 text-red-500 rounded-lg flex items-center justify-center text-2xl mb-4">🎯</div>
+          <h3 class="font-bold mb-2">Contratações erradas</h3>
+          <p class="text-gray-600 text-sm">Dificuldade em encontrar e reter as pessoas certas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUÇÃO -->
+  <section class="bg-white py-20 reveal">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">Como posso ajudar sua empresa</h2>
+      <p class="text-gray-600 text-lg max-w-3xl mx-auto">
+        Com mais de 10 anos de experiência em Gestão de Pessoas, ajudo empresas
+        a estruturar o RH de forma prática e estratégica.
+      </p>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="relative py-24 reveal
+                 bg-[url('https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1600&auto=format&fit=crop')]
+                 bg-cover bg-center parallax">
+    <div class="absolute inset-0 bg-stone-300/85"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto text-center px-4 text-gray-800">
+      <h2 class="text-2xl md:text-3xl font-bold mb-6">Vamos conversar sobre sua empresa?</h2>
+      <p class="text-lg mb-8">Agende uma conversa gratuita e entenda como estruturar o RH.</p>
+      <a href="https://wa.me/5511945659139?text=Ol%C3%A1%20Bruna!%20Gostaria%20de%20agendar%20uma%20conversa%20gratuita%20sobre%20consultoria%20de%20RH."
+   target="_blank"
+
+         class="inline-block bg-white text-green-600 px-8 py-4 rounded-full font-semibold hover:scale-105 transition shadow-xl">
+        Agendar conversa gratuita
+      </a>
+    </div>
+  </section>
+
+  <!-- CTA flutuante -->
+  <a href="https://wa.me/5511945659139?text=Ol%C3%A1%20Bruna!%20Gostaria%20de%20agendar%20uma%20conversa%20gratuita%20sobre%20consultoria%20de%20RH."
+   target="_blank"
+
+     class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full
+            bg-green-500 text-white text-xl shadow-xl hover:scale-110 transition"
+     style="animation: pulse 3s infinite;">
+    💬
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-stone-200 border-t border-stone-300 text-gray-800 py-20 mt-20">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-x-24 gap-y-12 text-left">
+    
+    <div class="space-y-6">
+      <h2 class="text-3xl font-bold text-grey-700 leading-tight">Bruna Ferreira</h2>
+      <p class="text-gray-600 text-base leading-relaxed">
+        Ajudamos empresas a inovar, crescer e potencializar seus resultados através de uma gestão estratégica de pessoas.
+      </p>
+    </div>
+
+    <div class="space-y-6">
+  <h3 class="text-xl font-bold border-l-4 border-green-600 pl-4 py-1">Contato —</h3>
+  <ul class="text-gray-600 text-base space-y-5">
+    <li class="leading-tight">Atendimento Presencial e Online</li>
+    
+    <li class="flex items-center gap-3">
+      <span class="text-xl">✉</span> 
+     <a href="mailto:bfconsultoriarh71@gmail.com" class="hover:text-green-700 transition font-medium">
+        bfconsultoriarh71@gmail.com
+      </a>
+    </li>
+
+    <li class="flex items-center gap-3">
+      <span class="text-xl">📞</span> +55 11 945659139
+    </li>
+  </ul>
+</div>
+
+    <div class="space-y-6">
+      <h3 class="text-xl font-bold border-l-4 border-green-600 pl-4 py-1">Soluções —</h3>
+      <ul class="text-gray-600 text-base space-y-5">
+        <li class="hover:text-green-700 transition cursor-pointer flex items-center gap-3">
+          <span class="text-green-700 font-bold text-lg">»</span> Gestão de pessoas
+        </li>
+        <li class="hover:text-green-700 transition cursor-pointer flex items-center gap-3">
+          <span class="text-green-700 font-bold text-lg">»</span> Treinamento de Líderes
+        </li>
+        <li class="hover:text-green-700 transition cursor-pointer flex items-center gap-3">
+          <span class="text-green-700 font-bold text-lg">»</span> People Analytics
+        </li>
+      </ul>
+    </div>
+  </div>
+  </footer>
+
+  <div class="bg-stone-300 border-t border-stone-400 text-gray-700 text-center py-4 text-sm">
+    © <span id="year"></span> <strong>Bruna Ferreira Consultoria em Recursos Humanos</strong>. Todos os direitos reservados.
+  </div>
+
+  <script>
+    // Reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const revealOnScroll = () => {
+      reveals.forEach(el => {
+        if (el.getBoundingClientRect().top < window.innerHeight - 80) {
+          el.classList.add('active');
+        }
+      });
+    };
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll();
+
+    // Voltar ao topo ao recarregar
+    if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+    window.addEventListener('load', () => window.scrollTo(0, 0));
+
+    // Ano dinâmico
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
